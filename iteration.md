@@ -6,7 +6,8 @@ my approach for this interation is to _redesign_ the business card and _deploy_ 
 
 # design
 I was inspired by a border concept I have been working on and then I also thought to implement the whole Windows XP aesthetic to the design.
-due to the restraint in time, I did not implement all the features that Windows XP had but I hoped the final product would still be satisfactory to users.
+
+due to the restraint in time, I did not implement all the features that Windows XP had but I hoped that the final product would still be satisfactory to users.
 
 
 
