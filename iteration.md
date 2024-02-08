@@ -1,6 +1,6 @@
 # analyze
 
-# ontwerp
+# design
 
 # build
 
