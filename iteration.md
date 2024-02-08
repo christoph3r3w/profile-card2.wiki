@@ -1,1 +1,7 @@
-.
+# analyze
+
+# ontwerp
+
+# build
+
+# test
