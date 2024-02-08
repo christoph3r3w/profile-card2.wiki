@@ -1,4 +1,4 @@
-**The purpose of this project is to redesign the business card that we made in sprint 1 as a server-side website  **
+**The purpose of this project is to redesign the business card that we made in sprint 1 as a server-side website**
 
 # analyze 
 
