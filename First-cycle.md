@@ -5,6 +5,7 @@
 I followed the workshop from Justus that helped clarify how _node.js_ works and how _HTTP_ routes functions. these were necessary and helped me get the initial picture on how server-side web-development works.
 
 * based on the instructions my approach was the following:
+
 I researched and then installed NPM, node.js and all the necessary packages, nodemon, and a "date-and-time" API.
 
 # bouwen 
