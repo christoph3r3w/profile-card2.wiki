@@ -2,7 +2,7 @@
 my design and code of sprint 1 did not reflect the standards I have for myself at this time, so I decided to take a different approach.
 
 ## Approach
-my approach for this interation is to _redesign_ the business card and _deploy_ it on cyclic.   
+my approach for this interation is to _redesign_ the business card and _deploy_ it with cyclic.   
 
 # design
 I was inspired by a border concept I have been working on and then I also thought to implement the whole Windows XP aesthetic to the design.
